@@ -1,0 +1,1 @@
+aac, augmentative-alternative-communication, augmentative-communication, assistive-technology, flutter, sqflite, text-to-speech, symbol-board, switch-scanning, offline-first, communication-app, accessibility, cross-platform, open-source, android, ios
